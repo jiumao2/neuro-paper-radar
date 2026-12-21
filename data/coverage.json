@@ -1,23 +1,23 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T06:08:05Z",
+  "generated_at": "2026-12-21T15:35:36Z",
   "coverage": {
     "preprints": 10212,
-    "published": 2877,
-    "total": 13089,
-    "accesses": 7476,
-    "citations": 13002,
-    "topics": 12969,
+    "published": 2881,
+    "total": 13093,
+    "accesses": 7491,
+    "citations": 13024,
+    "topics": 12991,
     "abstracts": 3551,
     "requested_start": "2025-12-21",
     "requested_end": "2026-12-21",
     "excluded": {
-      "preprint_v1_unverified": 2323,
-      "non_neuroscience_or_unknown_topics": 21264,
+      "preprint_v1_unverified": 2289,
+      "non_neuroscience_or_unknown_topics": 21324,
       "elife_vor_unverified_or_reviewed_preprint": 1
     },
     "oldest": "2025-12-21",
-    "newest": "2026-12-20",
+    "newest": "2026-12-21",
     "by_journal": [
       {
         "id": "nature",
@@ -27,8 +27,8 @@
           "1476-4687"
         ],
         "neuroscience_only": false,
-        "count": 234,
-        "candidates": 4500,
+        "count": 235,
+        "candidates": 4511,
         "measured_accesses": 0,
         "oldest": "2026-01-04",
         "newest": "2026-12-17"
@@ -41,11 +41,11 @@
           "1546-1726"
         ],
         "neuroscience_only": true,
-        "count": 374,
-        "candidates": 374,
+        "count": 375,
+        "candidates": 375,
         "measured_accesses": 0,
         "oldest": "2025-12-22",
-        "newest": "2026-12-17"
+        "newest": "2026-12-21"
       },
       {
         "id": "nature-methods",
@@ -56,7 +56,7 @@
         ],
         "neuroscience_only": false,
         "count": 28,
-        "candidates": 425,
+        "candidates": 433,
         "measured_accesses": 0,
         "oldest": "2025-12-29",
         "newest": "2026-12-17"
@@ -68,11 +68,11 @@
           "2041-1723"
         ],
         "neuroscience_only": false,
-        "count": 715,
-        "candidates": 12929,
+        "count": 717,
+        "candidates": 12973,
         "measured_accesses": 0,
         "oldest": "2025-12-21",
-        "newest": "2026-12-18"
+        "newest": "2026-12-20"
       },
       {
         "id": "journal-of-neuroscience",
@@ -151,181 +151,181 @@
     {
       "id": "biorxiv",
       "status": "ok",
-      "checked_at": "2026-12-21T05:38:29Z",
-      "last_success": "2026-12-21T06:06:30Z",
+      "checked_at": "2026-12-21T15:16:57Z",
+      "last_success": "2026-12-21T15:18:41Z",
       "last_full_success": "2026-12-21T06:06:30Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 15125,
+      "rows": 377,
       "excluded": {
-        "unresolved_v1": 1828
+        "unresolved_v1": 0
       },
       "errors": [],
-      "pages": 505
+      "pages": 13
     },
     {
       "id": "nature",
       "status": "ok",
-      "checked_at": "2026-12-21T06:06:30Z",
-      "last_success": "2026-12-21T06:06:52Z",
+      "checked_at": "2026-12-21T15:18:41Z",
+      "last_success": "2026-12-21T15:18:47Z",
       "last_full_success": "2026-12-21T06:06:52Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 4500,
+      "rows": 111,
       "excluded": {},
       "errors": [],
-      "api_total": 4500
+      "api_total": 111
     },
     {
       "id": "nature-neuroscience",
       "status": "ok",
-      "checked_at": "2026-12-21T06:06:52Z",
-      "last_success": "2026-12-21T06:06:55Z",
+      "checked_at": "2026-12-21T15:18:47Z",
+      "last_success": "2026-12-21T15:18:51Z",
       "last_full_success": "2026-12-21T06:06:55Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 374,
+      "rows": 7,
       "excluded": {},
       "errors": [],
-      "api_total": 374
+      "api_total": 7
     },
     {
       "id": "nature-methods",
       "status": "ok",
-      "checked_at": "2026-12-21T06:06:55Z",
-      "last_success": "2026-12-21T06:06:59Z",
+      "checked_at": "2026-12-21T15:18:51Z",
+      "last_success": "2026-12-21T15:18:55Z",
       "last_full_success": "2026-12-21T06:06:59Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 425,
+      "rows": 29,
       "excluded": {},
       "errors": [],
-      "api_total": 425
+      "api_total": 29
     },
     {
       "id": "nature-communications",
       "status": "ok",
-      "checked_at": "2026-12-21T06:06:59Z",
-      "last_success": "2026-12-21T06:07:45Z",
+      "checked_at": "2026-12-21T15:18:55Z",
+      "last_success": "2026-12-21T15:19:01Z",
       "last_full_success": "2026-12-21T06:07:45Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 12929,
+      "rows": 432,
       "excluded": {},
       "errors": [],
-      "api_total": 12929
+      "api_total": 432
     },
     {
       "id": "journal-of-neuroscience",
       "status": "ok",
-      "checked_at": "2026-12-21T06:07:45Z",
-      "last_success": "2026-12-21T06:07:48Z",
+      "checked_at": "2026-12-21T15:19:01Z",
+      "last_success": "2026-12-21T15:19:06Z",
       "last_full_success": "2026-12-21T06:07:48Z",
-      "requested_start": "2025-12-21",
+      "requested_start": "2026-12-13",
       "requested_end": "2026-12-21",
-      "rows": 723,
+      "rows": 23,
       "excluded": {},
       "errors": [],
-      "api_total": 723
+      "api_total": 23
     },
     {
       "id": "openalex",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:07:56Z",
-      "last_success": "2026-12-20T17:22:32Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:27:38Z",
+      "last_success": "2026-12-21T15:35:24Z",
       "last_full_success": null,
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
-      "rows": 0,
+      "rows": 36025,
       "excluded": {},
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ],
-      "requested_dois": 36677,
-      "unmatched": 273
+      "errors": [],
+      "requested_dois": 36707,
+      "alias_lookups": 75,
+      "unmatched": 187,
+      "aliases_deferred": 1974
     },
     {
       "id": "biorxiv-top-numeric",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:08:05Z",
-      "last_success": "2026-12-20T21:43:21Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:35:35Z",
+      "last_success": "2026-12-21T15:35:35Z",
       "rows": 5202,
-      "measured_upstream": 4947,
+      "measured_upstream": 4963,
       "requested_start": "2026-07-01",
-      "requested_end": "2026-12-20",
-      "upstream_updated_at": "2026-12-20T21:36:00Z",
-      "source_commit": "988b8008a5034782d5e2f39d358d9f5a5634cf6a",
-      "source_url": "https://github.com/RobertoDF/biorxiv-top/blob/988b8008a5034782d5e2f39d358d9f5a5634cf6a/usage.json",
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "requested_end": "2026-12-21",
+      "upstream_updated_at": "2026-12-21T05:30:00Z",
+      "source_commit": "bcdf2c3bb220ab416752e6c29c8575389a50b282",
+      "source_url": "https://github.com/RobertoDF/biorxiv-top/blob/bcdf2c3bb220ab416752e6c29c8575389a50b282/usage.json",
+      "errors": []
     },
     {
       "id": "elife",
-      "status": "partial",
-      "checked_at": "2026-12-21T06:07:48Z",
-      "last_success": "2026-12-20T17:21:38Z",
-      "last_full_success": "2026-12-16T09:01:48Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:19:06Z",
+      "last_success": "2026-12-21T15:19:22Z",
+      "last_full_success": "2026-12-21T15:19:22Z",
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
-      "rows": 2000,
+      "rows": 2104,
       "excluded": {},
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "errors": [],
+      "api_total": 2104
     },
     {
       "id": "plos-biology",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:07:56Z",
-      "last_success": "2026-12-20T17:21:51Z",
-      "last_full_success": "2026-12-20T17:21:51Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:19:22Z",
+      "last_success": "2026-12-21T15:19:34Z",
+      "last_full_success": "2026-12-21T15:19:34Z",
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
-      "rows": 0,
+      "rows": 118,
       "excluded": {},
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "errors": [],
+      "pages": 2,
+      "unique_dois": 118,
+      "source_schema_version": 2
     },
     {
       "id": "plos-computational-biology",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:07:56Z",
-      "last_success": "2026-12-20T17:22:27Z",
-      "last_full_success": "2026-12-20T17:22:27Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:19:34Z",
+      "last_success": "2026-12-21T15:20:10Z",
+      "last_full_success": "2026-12-21T15:20:10Z",
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
-      "rows": 0,
+      "rows": 279,
       "excluded": {},
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "errors": [],
+      "pages": 3,
+      "unique_dois": 279,
+      "source_schema_version": 2
     },
     {
       "id": "plos-one",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:07:56Z",
-      "last_success": "2026-12-20T21:43:13Z",
-      "last_full_success": "2026-12-20T21:43:13Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:20:10Z",
+      "last_success": "2026-12-21T15:27:38Z",
+      "last_full_success": "2026-12-21T15:27:38Z",
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
-      "rows": 0,
+      "rows": 3678,
       "excluded": {},
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "errors": [],
+      "pages": 37,
+      "unique_dois": 3678,
+      "source_schema_version": 2
     },
     {
       "id": "elife-api",
       "status": "partial",
-      "checked_at": "2026-12-21T06:08:05Z",
+      "checked_at": "2026-12-21T15:35:35Z",
       "last_success": "2026-12-20T21:54:06Z",
       "requested_start": "2025-12-21",
       "requested_end": "2026-12-21",
       "rows": 0,
       "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
+        "eLife cumulative metric missing"
       ],
       "reviewed_preprint_only": 0,
       "deferred": 0
@@ -333,30 +333,28 @@
   ],
   "readership": {
     "status": "partial",
-    "measured": 7476,
+    "measured": 7491,
     "reason": "Partial raw readership: available bioRxiv monthly views+PDF facts; PLOS source-defined all-time views; eLife all-version page views. These sources count different events and windows",
     "source": {
       "id": "biorxiv-top-numeric",
-      "status": "failed",
-      "checked_at": "2026-12-21T06:08:05Z",
-      "last_success": "2026-12-20T21:43:21Z",
+      "status": "ok",
+      "checked_at": "2026-12-21T15:35:35Z",
+      "last_success": "2026-12-21T15:35:35Z",
       "rows": 5202,
-      "measured_upstream": 4947,
+      "measured_upstream": 4963,
       "requested_start": "2026-07-01",
-      "requested_end": "2026-12-20",
-      "upstream_updated_at": "2026-12-20T21:36:00Z",
-      "source_commit": "988b8008a5034782d5e2f39d358d9f5a5634cf6a",
-      "source_url": "https://github.com/RobertoDF/biorxiv-top/blob/988b8008a5034782d5e2f39d358d9f5a5634cf6a/usage.json",
-      "errors": [
-        "Refresh time budget reached; successful partial data retained and remaining requests deferred"
-      ]
+      "requested_end": "2026-12-21",
+      "upstream_updated_at": "2026-12-21T05:30:00Z",
+      "source_commit": "bcdf2c3bb220ab416752e6c29c8575389a50b282",
+      "source_url": "https://github.com/RobertoDF/biorxiv-top/blob/bcdf2c3bb220ab416752e6c29c8575389a50b282/usage.json",
+      "errors": []
     },
     "nature": {
       "module": "offline-import",
       "live_fetch_enabled": false,
       "status": "awaiting-authorized-data",
       "measured": 0,
-      "total": 1351,
+      "total": 1355,
       "approximate": 0,
       "last_import": null,
       "errors": []
@@ -388,7 +386,7 @@
     "metadata_hours": 6,
     "citations": "daily",
     "repair": "weekly",
-    "last_citations": "2026-12-20T05:15:47Z",
+    "last_citations": "2026-12-21T15:35:24Z",
     "last_repair": "2026-12-17T13:24:23Z"
   }
 }
